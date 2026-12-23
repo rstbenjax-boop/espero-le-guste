@@ -1,173 +1,264 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Para Melanie ❤️</title>
+<meta name="theme-color" content="#fff0f4">
+<title>Un regalito para Cristina ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
 
 <style>
-* {
-    box-sizing: border-box;
-}
+* {box-sizing:border-box;margin:0;padding:0}
 
 body {
-    margin: 0;
-    min-height: 100vh;
-    font-family: Georgia, serif;
-    background: linear-gradient(135deg, #190916, #681c43, #170c22);
-    color: white;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    overflow-x: hidden;
-    padding: 25px 15px;
+  min-height:100vh;
+  background:linear-gradient(150deg,#fff0f4,#fce1e9,#fff8ef);
+  color:#754657;
+  font-family:Poppins,sans-serif;
+  overflow-x:hidden;
 }
 
-.card {
-    width: 100%;
-    max-width: 430px;
-    padding: 30px 22px;
-    border: 1px solid #ffb6d5;
-    border-radius: 25px;
-    background: rgba(255,255,255,0.08);
-    box-shadow: 0 0 35px #ff4f9a33;
-    position: relative;
-    z-index: 1;
+.snow {
+  position:fixed;
+  top:-20px;
+  color:#fff;
+  text-shadow:0 0 5px #dba9b9;
+  pointer-events:none;
+  animation:fall linear infinite;
+}
+
+@keyframes fall {
+  to {transform:translateY(110vh) rotate(360deg)}
+}
+
+.container {
+  width:90%;
+  max-width:420px;
+  margin:auto;
+  padding:55px 0 45px;
+  text-align:center;
+}
+
+.top {
+  font-size:11px;
+  letter-spacing:4px;
+  color:#b77b91;
 }
 
 h1 {
-    color: #ffb6d5;
-    font-size: 2.1rem;
+  font-family:'Great Vibes',cursive;
+  font-size:65px;
+  font-weight:400;
+  color:#b76d87;
+  margin:18px 0 5px;
+}
+
+.subtitle {
+  font-family:'Playfair Display',serif;
+  font-size:17px;
+  color:#916579;
 }
 
 .heart {
-    font-size: 55px;
-    animation: latido 1.2s infinite;
+  font-size:35px;
+  margin:20px;
+  animation:pulse 1.8s infinite;
 }
 
-p {
-    line-height: 1.8;
+@keyframes pulse {
+  50% {transform:scale(1.2)}
+}
+
+.box {
+  background:#ffffffb8;
+  border:1px solid #e9bdca;
+  border-radius:25px;
+  padding:30px 20px;
+  margin-top:20px;
+  box-shadow:0 12px 35px #b97b8b22;
+}
+
+.gift {
+  font-size:100px;
+  cursor:pointer;
+  display:inline-block;
+  transition:.4s;
+}
+
+.gift:active {transform:scale(.85)}
+
+.hint {
+  font-size:12px;
+  margin-top:10px;
+  color:#a77a8c;
 }
 
 button {
-    background: #ff75ad;
-    color: #321022;
-    border: none;
-    padding: 13px 20px;
-    border-radius: 30px;
-    font-size: 16px;
-    cursor: pointer;
-    margin-top: 15px;
+  background:#bd8298;
+  color:white;
+  border:0;
+  border-radius:30px;
+  padding:14px 24px;
+  font-family:Poppins,sans-serif;
+  margin-top:22px;
+  font-size:13px;
+  cursor:pointer;
 }
 
-button:hover {
-    background: #ffc1dc;
+.letter {
+  display:none;
+  margin-top:25px;
+  background:#fff9f7;
+  border:1px solid #f0d6dc;
+  border-radius:18px;
+  padding:25px 20px;
+  text-align:left;
+  animation:show .8s ease;
 }
 
-#carta {
-    display: none;
-    margin-top: 24px;
-    animation: aparecer 1s ease;
+@keyframes show {
+  from {opacity:0;transform:translateY(15px)}
+  to {opacity:1;transform:translateY(0)}
 }
 
-.flotante {
-    position: fixed;
-    bottom: -30px;
-    animation: subir 7s linear forwards;
-    pointer-events: none;
-    z-index: 0;
+.letter h2 {
+  font-family:'Great Vibes',cursive;
+  font-size:38px;
+  text-align:center;
+  color:#bd8298;
+  font-weight:400;
+  margin-bottom:18px;
 }
 
-@keyframes latido {
-    50% { transform: scale(1.2); }
+.letter p {
+  font-family:'Playfair Display',serif;
+  font-size:16px;
+  line-height:1.9;
+  white-space:pre-line;
 }
 
-@keyframes subir {
-    to {
-        transform: translateY(-110vh) rotate(25deg);
-        opacity: 0;
-    }
+.signature {
+  text-align:right;
+  font-family:'Great Vibes',cursive;
+  font-size:30px;
+  color:#bd8298;
+  margin-top:20px;
 }
 
-@keyframes aparecer {
-    from { opacity: 0; transform: translateY(12px); }
-    to { opacity: 1; transform: translateY(0); }
+.footer {
+  font-family:'Great Vibes',cursive;
+  font-size:30px;
+  margin-top:35px;
+  color:#bd8298;
 }
+
+.hidden {display:none}
 </style>
 </head>
 
 <body>
 
-<main class="card">
-    <div class="heart">❤️</div>
+<div id="snow"></div>
 
-    <h1>Para ti, Melanie</h1>
+<main class="container">
 
-    <p>
-        Melanie Scarlett Ávila Martínez...
-        <br>
-        Hay nombres que se leen,
-        y hay nombres que se sienten.
+  <div class="top">UN PEQUEÑO DETALLE PARA TI</div>
+
+  <h1>Para mi Cristinita</h1>
+
+  <p class="subtitle">
+    Porque la distancia no impide tener detalles bonitos.
+  </p>
+
+  <div class="heart">♡</div>
+
+  <section class="box">
+
+    <p style="font-size:14px">
+      Tengo algo pequeñito que quiero regalarte...
     </p>
 
-    <p>
-        Y el tuyo tiene algo especial
-        que todavía estoy intentando explicar.
+    <div class="gift" id="gift" onclick="openGift()">
+      🎁
+    </div>
+
+    <p class="hint" id="hint">
+      Toca la cajita para descubrir tu sorpresa.
     </p>
 
-    <button onclick="revelarCarta()">
-        💌 Abrir tu mensaje secreto
-    </button>
+    <div class="letter" id="letter">
 
-    <section id="carta">
-        <h2>Una pequeña confesión...</h2>
+      <h2>Una cartita para ti</h2>
 
-        <p>
-            No sé qué nos tenga preparado el destino,
-            ni quiero apresurar las cosas.
-            Pero sí sé que me gusta conocerte,
-            descubrir tu forma de ser
-            y encontrar nuevas razones para sonreír.
-        </p>
+      <p id="message"></p>
 
-        <p>
-            No necesitas ser perfecta para ser especial.
-            A veces basta con ser tú.
-        </p>
+      <div class="signature">
+        Con cariño, Benja ♡
+      </div>
 
-        <p>
-            Y si estas palabras consiguen sacarte
-            aunque sea una pequeña sonrisa,
-            entonces ya valió la pena escribirlas.
-        </p>
+    </div>
 
-        <div class="heart">💗</div>
-        <p>Con cariño, para alguien especial.</p>
-    </section>
+  </section>
+
+  <div class="footer">
+    Feliz Navidad, preciosa.
+  </div>
+
+  <p style="font-size:10px;margin-top:12px;color:#b58b99">
+    Navidad 2026 · Un regalo hecho con cariño.
+  </p>
+
 </main>
 
 <script>
-function revelarCarta() {
-    document.getElementById("carta").style.display = "block";
-    crearCorazones();
+
+// ✨ PERSONALIZA AQUÍ TU MENSAJE ✨
+const mensaje = `Mi Cristinita:
+
+Quería regalarte algo diferente esta Navidad.
+Aunque hoy nos separen algunos kilómetros,
+quería hacerte llegar un pequeño detalle
+que te sacara una sonrisa.
+
+Espero que esta Navidad esté llena de
+momentos bonitos, tranquilidad, alegría
+y muchas razones para sonreír.
+
+No importa la distancia, siempre hay
+formas bonitas de hacerle saber a alguien
+que le tienes un cariño especial.
+
+Nunca dejes de ser esa personita tan
+especial que eres.
+
+Te mando un abrazo enorme.
+Que tengas una Navidad preciosa. ❤️`;
+
+// No necesitas modificar nada debajo.
+document.getElementById("message").textContent=mensaje;
+
+function openGift(){
+  document.getElementById("gift").textContent="💝";
+  document.getElementById("letter").style.display="block";
+  document.getElementById("hint").textContent=
+    "Una pequeña sorpresa hecha especialmente para ti ♡";
+  document.getElementById("gift").onclick=null;
 }
 
-function crearCorazones() {
-    for (let i = 0; i < 18; i++) {
-        const corazon = document.createElement("span");
-        corazon.className = "flotante";
-        corazon.textContent = Math.random() > 0.5 ? "❤️" : "💕";
-        corazon.style.left = Math.random() * 100 + "vw";
-        corazon.style.fontSize = (16 + Math.random() * 20) + "px";
-        corazon.style.animationDuration = (4 + Math.random() * 4) + "s";
-
-        document.body.appendChild(corazon);
-
-        setTimeout(() => corazon.remove(), 8500);
-    }
+// Nieve
+for(let i=0;i<35;i++){
+  let s=document.createElement("div");
+  s.className="snow";
+  s.textContent="❄";
+  s.style.left=Math.random()*100+"vw";
+  s.style.fontSize=(10+Math.random()*12)+"px";
+  s.style.animationDuration=(6+Math.random()*8)+"s";
+  s.style.animationDelay=(-Math.random()*10)+"s";
+  document.getElementById("snow").appendChild(s);
 }
+
 </script>
-
 </body>
 </html>
